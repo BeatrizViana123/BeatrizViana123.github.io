@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01. Gerador de Paletas | Beatriz Viana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #fafafa; color: #18181b; min-height: 100vh; display: flex; flex-direction: column; padding: 2rem; }
+    header { display: flex; justify-content: space-between; align-items: center; max-width: 960px; width: 100%; margin: 0 auto 2rem; }
+    a.back { text-decoration: none; color: #4f46e5; font-weight: 600; font-size: 0.95rem; }
+    h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.5rem; }
+    .palette { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; max-width: 960px; width: 100%; margin: 0 auto; flex: 1; }
+    .swatch { border-radius: 16px; display: flex; flex-direction: column; justify-content: flex-end; padding: 1.25rem; cursor: pointer; transition: transform 0.2s; border: 1px solid rgba(0,0,0,0.06); min-height: 240px; }
+    .swatch:hover { transform: translateY(-5px); }
+    .hex { background: rgba(255,255,255,0.88); backdrop-filter: blur(6px); padding: 0.5rem 0.75rem; border-radius: 8px; font-weight: 600; font-size: 0.9rem; text-align: center; }
+    .controls { text-align: center; margin-top: 2rem; }
+    button { background: #4f46e5; color: #fff; border: none; padding: 0.85rem 1.75rem; border-radius: 10px; font-weight: 600; cursor: pointer; font-size: 0.95rem; }
+    button:hover { filter: brightness(1.1); }
+    p.hint { color: #71717a; font-size: 0.85rem; margin-top: 0.6rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../index.html#laboratorio" class="back">← Voltar ao Portfólio</a>
+    <h1>01. Gerador de Paletas</h1>
+  </header>
+
+  <main class="palette" id="palette"></main>
+
+  <div class="controls">
+    <button onclick="generatePalette()">Gerar Nova Paleta</button>
+    <p class="hint">Clique em uma cor para copiar o HEX ou pressione <strong>Espaço</strong>.</p>
+  </div>
+
+  <script>
+    const paletteEl = document.getElementById('palette');
+
+    function hslToHex(h, s, l) {
+      l /= 100;
+      const a = s * Math.min(l, 1 - l) / 100;
+      const f = n => {
+        const k = (n + h / 30) % 12;
+        const color = l - a * Math.max(Math.min(k - 3, 9 - k, 1), -1);
+        return Math.round(255 * color).toString(16).padStart(2, '0');
+      };
+      return `#${f(0)}${f(8)}${f(4)}`.toUpperCase();
+    }
+
+    function generatePalette() {
+      paletteEl.innerHTML = '';
+      const baseHue = Math.floor(Math.random() * 360);
+      for (let i = 0; i < 4; i++) {
+        const hue = (baseHue + i * 35) % 360;
+        const hex = hslToHex(hue, 65, 62);
+        const card = document.createElement('div');
+        card.className = 'swatch';
+        card.style.backgroundColor = hex;
+        card.innerHTML = `<span class="hex">${hex}</span>`;
+        card.onclick = () => {
+          navigator.clipboard.writeText(hex);
+          card.querySelector('.hex').textContent = 'Copiado!';
+          setTimeout(() => card.querySelector('.hex').textContent = hex, 1000);
+        };
+        paletteEl.appendChild(card);
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.code === 'Space') { e.preventDefault(); generatePalette(); }
+    });
+
+    generatePalette();
+  </script>
+</body>
+</html>

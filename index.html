@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beatriz Viana | Portfólio</title>
+  <!-- Fontes modernas do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navegação Minimalista -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">&lt;Beatriz Viana /&gt;</a>
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#laboratorio">Laboratório</a>
+        <a href="#contato">Contato</a>
+        <button id="theme-toggle" aria-label="Alternar tema" title="Alternar modo claro/escuro">
+          <!-- Ícone Lua (Modo Escuro) -->
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <!-- Ícone Sol (Modo Claro) -->
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-text reveal">
+        <span class="badge">Olá, mundo! 👋</span>
+        <h1>Eu sou <span class="highlight">Beatriz Viana</span>.<br>Desenvolvo aplicações web, mobile e soluções integradas com IoT</h1>
+        <p>Graduada em Engenharia da Computação e apaixonada por criar interfaces limpas, aplicativos funcionais e projetos que conectam software ao mundo físico.</p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+          <a href="https://github.com/BeatrizViana123" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          <a href="https://www.linkedin.com/in/beatriz-viana-451326268/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- Elemento Visual Orgânico com Foto -->
+      <div class="hero-visual reveal">
+        <div class="photo-blob-container">
+          <!-- Fundo orgânico colorido -->
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="blob-bg">
+            <path fill="var(--accent)" d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,79.6,-45.8C87.4,-32.6,90,-16.3,88.5,-0.9C87,14.6,81.4,29.2,73.1,42.2C64.8,55.2,53.8,66.6,40.4,73.8C27,81,11.2,84,-3.9,89.8C-19,95.6,-33.4,104.2,-46.1,99.5C-58.8,94.8,-69.8,76.8,-77.6,60.1C-85.4,43.4,-90,28,-91.4,12.3C-92.8,-3.4,-91,-19.4,-83.6,-33.1C-76.2,-46.8,-63.2,-58.2,-49.1,-65.4C-35,-72.6,-19.8,-75.6,-3.8,-69.9C12.2,-64.2,30.6,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
+          </svg>
+
+          <!-- Sua foto (verifique se o arquivo se chama perfil.jpg ou ajuste a extensão) -->
+         <img src="perfil.jpeg" alt="Foto de perfil de Beatriz Viana" class="profile-photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre & Stack -->
+    <section id="sobre" class="section container reveal">
+      <h2 class="section-title">Sobre Mim</h2>
+      <div class="about-grid">
+        <p class="about-bio">
+          Sou estudante de tecnologia com foco em desenvolvimento mobile, web e sistemas embarcados. Ao longo da minha formação e experiências práticas, desenvolvi projetos que vão desde aplicativos conectados a sensores até algoritmos de processamento digital de imagens e interfaces responsivas. Gosto de unir raciocínio lógico, código bem estruturado e design minimalista para resolver problemas reais — sempre aprendendo novas ferramentas e transformando ideias em aplicações funcionais.
+        </p>
+        <div class="skills-box">
+          <h3>Tecnologias &amp; Ferramentas</h3>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">FlutterFlow</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Python</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">HTML &amp; CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Java</span>
+            <span class="tag">Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section container reveal">
+      <div class="section-header">
+        <h2 class="section-title">Projetos em Destaque</h2>
+        <p class="section-subtitle">Algumas aplicações que desenvolvi e outras que estão saindo do forno.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Card 1: Projeto Real -->
+        <article class="project-card">
+          <div class="card-top">
+            <span class="folder-icon">🪴</span>
+            <div class="card-links">
+              <a href="https://github.com/Guilherme-Ryan31/Smart-Garden" target="_blank" rel="noopener" aria-label="Código no GitHub">GitHub ↗</a>
+            </div>
+          </div>
+          <h3>Smart Garden App</h3>
+          <p>Aplicativo Android para monitoramento inteligente de plantas em tempo real, integrado a microcontrolador ESP32, sensores ambientais e banco de dados em nuvem.</p>
+          <div class="card-techs">
+            <span>Flutter</span>
+            <span>Firebase</span>
+            <span>Figma</span>
+            <span>ESP32</span>
+          </div>
+        </article>
+
+        <!-- Card 2: Projeto Real / Acadêmico -->
+        <article class="project-card">
+          <div class="card-top">
+            <span class="folder-icon">📹</span>
+            <div class="card-links">
+              <a href="https://github.com/Guilherme-Ryan31/Sistema_camera" target="_blank" rel="noopener" aria-label="Código no GitHub">GitHub ↗</a>
+            </div>
+          </div>
+          <h3>Detecção de Anomalias em Vídeo</h3>
+          <p>Solução de vigilância inteligente que processa imagens em tempo real para detectar comportamentos humanos atípicos, dispensando hardware especializado ao operar com webcams e câmeras de dispositivos móveis.</p>
+          <div class="card-techs">
+            <span>Python</span>
+            <span>OpenCV</span>
+            <span>NumPy</span>
+            <span>VideoMAE</span>
+            <span>YOLO</span>
+            <span>TCC</span>
+          </div>
+        </article>
+
+        <!-- Card 3: Espaço para Projeto Futuro -->
+        <article class="project-card card-wip">
+          <div class="card-top">
+            <span class="badge-wip">Em desenvolvimento</span>
+          </div>
+          <h3>Próximo Projeto Web</h3>
+          <p>Espaço reservado para uma nova aplicação full-stack que estou projetando no momento. Em breve com repositório aberto.</p>
+          <div class="card-techs">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção Laboratório (Toque Criativo) -->
+    <section id="laboratorio" class="section container reveal">
+      <h2 class="section-title">Laboratório Criativo</h2>
+      <p class="section-subtitle">Pequenos experimentos de interface, animações CSS e lógica.</p>
+      <div class="lab-list">
+        <a href="lab/paletas.html" class="lab-item">
+          <span>01. Gerador de Paletas Minimalistas</span>
+          <span class="arrow">→</span>
+        </a>
+        <a href="lab/relogio.html" class="lab-item">
+          <span>02. Relógio Digital com Glassmorphism</span>
+          <span class="arrow">→</span>
+        </a>
+        <a href="lab/filtros.html" class="lab-item">
+          <span>03. Simulador de Filtros de Imagem</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section container reveal">
+      <div class="contact-box">
+        <h2>Vamos conversar?</h2>
+        <p>Estou aberta a oportunidades, colaborações em projetos e troca de ideias sobre tecnologia.</p>
+        <div class="contact-actions">
+          <button id="copy-email" class="btn btn-primary" data-email="beatrizviana5840@gmail.com">
+            Copiar E-mail
+          </button>
+          <span id="copy-feedback" class="copy-feedback">E-mail copiado! ✨</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido com código limpo por Beatriz Viana • 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
