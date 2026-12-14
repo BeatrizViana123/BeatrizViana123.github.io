@@ -7,10 +7,34 @@
   <!-- Fontes modernas do Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20S3 14.5 3 8.6C3 4.500 8.500 3 12 7c3.500-4 9-2.500 9 1.600C21 14.500 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="terminal" viewBox="0 0 220 110">
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Janela de terminal -->
+    <g transform="rotate(-7 46 38)">
+      <rect x="10" y="10" width="76" height="54" rx="10"/>
+      <line x1="10" y1="24" x2="86" y2="24"/>
+      <!-- Botões da janela -->
+      <circle cx="20" cy="17" r="1.2" fill="currentColor"/>
+      <circle cx="27" cy="17" r="1.2" fill="currentColor"/>
+      <circle cx="34" cy="17" r="1.2" fill="currentColor"/>
+      <!-- Símbolo >_ -->
+      <polyline points="24,36 33,43 24,50"/>
+      <line x1="39" y1="50" x2="54" y2="50"/>
+    </g>
+    <!-- Linha tracejada conectando ao QR Code -->
+    <path d="M84 58c24 22 52 14 52-4s-26-14-18 8 42 30 96 24" stroke-dasharray="5 7"/>
+  </g>
+</symbol>
+    <symbol id="leaf" viewBox="0 0 80 130"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 126C30 92 42 52 56 10"/><path d="M56 10c10 12 8 26-6 34-6-12-4-24 6-34ZM45 46c-16-2-27-12-28-27 17 1 27 11 28 27ZM39 66c8-14 20-20 34-18-5 16-18 23-34 18ZM30 86C14 87 4 79 2 65c17-2 27 6 28 21ZM24 102c8-12 20-16 32-13-6 13-18 18-32 13Z"/></g></symbol>
+    <symbol id="pencil" viewBox="0 0 160 40"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 30c18-14 36 8 56-4M58 26l6-13 28-10 6 10-28 12Z M64 13l6 12M98 24c20 16 40-10 60-2"/></g></symbol>
+  </svg>
 
   <!-- Navegação Minimalista -->
   <header class="navbar">
@@ -32,11 +56,12 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Capa -->
     <section class="hero container">
-      <div class="hero-text reveal">
-        <span class="badge">Olá, mundo! </span>
-        <h1>Eu sou <span class="highlight">Beatriz Viana</span>.<br>Desenvolvo aplicações web, mobile e soluções integradas com IoT</h1>
+      <div class="hero-text">
+        <p class="hello">Olá, mundo! <svg class="mini" aria-hidden="true"><use href="#heart"/></svg></p>
+        <h1>Eu sou Beatriz Viana</h1>
+        <p class="role">Desenvolvo aplicações web, mobile e soluções integradas com IoT</p>
         <p>Graduada em Engenharia da Computação e apaixonada por criar interfaces limpas, aplicativos funcionais e projetos que conectam software ao mundo físico.</p>
         <div class="hero-actions">
           <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
@@ -46,62 +71,71 @@
         </div>
       </div>
 
-      <!-- Elemento Visual Orgânico com Foto -->
-      <div class="hero-visual reveal">
-        <div class="photo-blob-container">
-          <!-- Fundo orgânico colorido -->
-          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="blob-bg">
-            <path fill="var(--accent)" d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,79.6,-45.8C87.4,-32.6,90,-16.3,88.5,-0.9C87,14.6,81.4,29.2,73.1,42.2C64.8,55.2,53.8,66.6,40.4,73.8C27,81,11.2,84,-3.9,89.8C-19,95.6,-33.4,104.2,-46.1,99.5C-58.8,94.8,-69.8,76.8,-77.6,60.1C-85.4,43.4,-90,28,-91.4,12.3C-92.8,-3.4,-91,-19.4,-83.6,-33.1C-76.2,-46.8,-63.2,-58.2,-49.1,-65.4C-35,-72.6,-19.8,-75.6,-3.8,-69.9C12.2,-64.2,30.6,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
-          </svg>
-
-          <!-- Sua foto (verifique se o arquivo se chama perfil.jpg ou ajuste a extensão) -->
-         <img src="perfil.jpeg" alt="Foto de perfil de Beatriz Viana" class="profile-photo" />
+      <div class="poster">
+        <svg class="giant" viewBox="0 0 400 450" aria-hidden="true">
+          <text x="0" y="128" textLength="400" lengthAdjust="spacingAndGlyphs">PORT</text>
+          <text x="0" y="290" textLength="220" lengthAdjust="spacingAndGlyphs">FÓ</text>
+          <text x="0" y="438" textLength="230" lengthAdjust="spacingAndGlyphs">LIO</text>
+        </svg>
+        <div class="photo-frame">
+          <img src="perfil.jpeg" alt="Foto de perfil de Beatriz Viana" class="profile-photo" />
         </div>
+        <svg class="doodle s1" aria-hidden="true"><use href="#spark"/></svg><svg class="doodle s2" aria-hidden="true"><use href="#spark"/></svg><svg class="doodle s3" aria-hidden="true"><use href="#spark"/></svg><svg class="doodle s4" aria-hidden="true"><use href="#heart"/></svg>
+        <span class="dots" aria-hidden="true"></span>
+        <p class="year">2026</p>
       </div>
     </section>
 
     <!-- Sobre & Stack -->
     <section id="sobre" class="section container reveal">
-      <h2 class="section-title">Sobre Mim</h2>
+      <header class="page-head"><h2 class="section-title">Sobre mim</h2><svg class="doodle t1" aria-hidden="true"><use href="#spark"/></svg><svg class="doodle t2" aria-hidden="true"><use href="#spark"/></svg></header>
       <div class="about-grid">
-        <p class="about-bio">
-          Sou estudante de tecnologia com foco em desenvolvimento mobile, web e sistemas embarcados. Ao longo da minha formação e experiências práticas, desenvolvi projetos que vão desde aplicativos conectados a sensores até algoritmos de processamento digital de imagens e interfaces responsivas. Gosto de unir raciocínio lógico, código bem estruturado e design minimalista para resolver problemas reais — sempre aprendendo novas ferramentas e transformando ideias em aplicações funcionais.
-        </p>
-        <div class="skills-box">
-          <h3>Tecnologias &amp; Ferramentas</h3>
-          <div class="tags">
-            <span class="tag">Flutter</span>
-            <span class="tag">FlutterFlow</span>
-            <span class="tag">Figma</span>
-            <span class="tag">Firebase</span>
-            <span class="tag">Python</span>
-            <span class="tag">OpenCV</span>
-            <span class="tag">HTML &amp; CSS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Java</span>
-            <span class="tag">Git &amp; GitHub</span>
+        <figure class="polaroid">
+          <img src="perfil.jpeg" alt="" />
+          <figcaption>oi, sou a Bia <svg class="mini" aria-hidden="true"><use href="#heart"/></svg></figcaption>
+        </figure>
+        <div>
+          <p class="about-bio">Sou estudante de tecnologia com foco em desenvolvimento mobile, web e sistemas embarcados. Ao longo da minha formação e experiências práticas, desenvolvi projetos que vão desde aplicativos conectados a sensores até algoritmos de processamento digital de imagens e interfaces responsivas. Gosto de unir raciocínio lógico, código bem estruturado e design minimalista para resolver problemas reais — sempre aprendendo novas ferramentas e transformando ideias em aplicações funcionais.</p>
+          <div class="specialty">
+            <p>Minha especialidade</p>
+            <strong>Mobile + IoT</strong>
+            <svg class="doodle pencil" aria-hidden="true"><use href="#pencil"/></svg>
           </div>
         </div>
+        <div class="skills-box">
+          <h3>Meu kit de ferramentas</h3>
+          <ul class="toolkit">
+            <li><b aria-hidden="true">Fl</b>Flutter</li>
+            <li><b aria-hidden="true">FF</b>FlutterFlow</li>
+            <li><b aria-hidden="true">Fg</b>Figma</li>
+            <li><b aria-hidden="true">Fb</b>Firebase</li>
+            <li><b aria-hidden="true">Py</b>Python</li>
+            <li><b aria-hidden="true">CV</b>OpenCV</li>
+            <li><b aria-hidden="true">&lt;&gt;</b>HTML &amp; CSS</li>
+            <li><b aria-hidden="true">JS</b>JavaScript</li>
+            <li><b aria-hidden="true">Jv</b>Java</li>
+            <li><b aria-hidden="true">Git</b>Git &amp; GitHub</li>
+          </ul>
+        </div>
       </div>
+      <div class="page-foot" aria-hidden="true"><span>01</span><i></i><svg class="mini" aria-hidden="true"><use href="#spark"/></svg></div>
     </section>
 
     <!-- Projetos -->
     <section id="projetos" class="section container reveal">
-      <div class="section-header">
-        <h2 class="section-title">Projetos em Destaque</h2>
-        <p class="section-subtitle">Algumas aplicações que desenvolvi e outras que estão saindo do forno.</p>
-      </div>
+      <header class="page-head"><h2 class="section-title">Projetos em destaque</h2><p class="section-subtitle">Algumas aplicações que desenvolvi e outras que estão saindo do forno.</p><svg class="doodle t1" aria-hidden="true"><use href="#spark"/></svg><svg class="doodle t2" aria-hidden="true"><use href="#spark"/></svg></header>
 
       <div class="projects-grid">
         <!-- Card 1: Projeto Real -->
         <article class="project-card">
+          <div class="thumb"><svg viewBox="0 0 300 170" aria-hidden="true"><g class="ln"><path d="M118 112h64l-8 44h-48Z" class="fill"/><path d="M150 112V62"/><path d="M150 84c-30 2-44-14-44-34 28-2 44 12 44 34ZM150 72c2-30 20-44 46-42 0 28-18 44-46 42Z" class="fill"/><rect x="28" y="76" width="44" height="70" rx="8" class="fill"/><path d="M38 96h24M38 108h16M38 128l8-8 7 5 9-11"/><path d="M222 72c14 10 14 30 0 40M236 62c22 16 22 44 0 60M72 112h46" stroke-dasharray="4 6"/></g></svg></div>
           <div class="card-top">
-            <span class="folder-icon">🪴</span>
             <div class="card-links">
               <a href="https://github.com/Guilherme-Ryan31/Smart-Garden" target="_blank" rel="noopener" aria-label="Código no GitHub">GitHub ↗</a>
             </div>
           </div>
           <h3>Smart Garden App</h3>
+          <p class="kind">App mobile com IoT</p>
           <p>Aplicativo Android para monitoramento inteligente de plantas em tempo real, integrado a microcontrolador ESP32, sensores ambientais e banco de dados em nuvem.</p>
           <div class="card-techs">
             <span>Flutter</span>
@@ -113,13 +147,14 @@
 
         <!-- Card 2: Projeto Real / Acadêmico -->
         <article class="project-card">
+          <div class="thumb"><svg viewBox="0 0 300 170" aria-hidden="true"><g class="ln"><path d="M64 46V26h22M214 26h22v20M236 126v20h-22M86 146H64v-20"/><circle cx="150" cy="62" r="17" class="fill"/><path d="M150 80v34M150 90l-28-18M150 90l28 8M150 114l-20 30M150 114l24 26"/><rect x="108" y="38" width="84" height="114" rx="4" stroke-dasharray="6 6"/><circle cx="262" cy="36" r="7" class="fill"/><path d="M30 150h30M240 160h30"/></g></svg></div>
           <div class="card-top">
-            <span class="folder-icon">📹</span>
             <div class="card-links">
               <a href="https://github.com/Guilherme-Ryan31/Sistema_camera" target="_blank" rel="noopener" aria-label="Código no GitHub">GitHub ↗</a>
             </div>
           </div>
           <h3>Detecção de Anomalias em Vídeo</h3>
+          <p class="kind">Visão computacional, TCC</p>
           <p>Solução de vigilância inteligente que processa imagens em tempo real para detectar comportamentos humanos atípicos, dispensando hardware especializado ao operar com webcams e câmeras de dispositivos móveis.</p>
           <div class="card-techs">
             <span>Python</span>
@@ -133,55 +168,67 @@
 
         <!-- Card 3: Espaço para Projeto Futuro -->
         <article class="project-card card-wip">
+          <div class="thumb"><svg viewBox="0 0 300 170" aria-hidden="true"><g class="ln"><rect x="52" y="28" width="196" height="118" rx="10" class="fill"/><path d="M52 52h196M66 40h.1M78 40h.1M90 40h.1M72 74h68M72 90h48M72 106h58"/><path d="M196 70c3 18 10 26 28 29-18 3-25 11-28 29-3-18-10-26-28-29 18-3 25-11 28-29Z"/></g></svg></div>
           <div class="card-top">
             <span class="badge-wip">Em desenvolvimento</span>
           </div>
           <h3>Próximo Projeto Web</h3>
+          <p class="kind">Aplicação web</p>
           <p>Espaço reservado para uma nova aplicação full-stack que estou projetando no momento. Em breve com repositório aberto.</p>
-          <div class="card-techs">
-          </div>
-        </article>
+          </article>
       </div>
+      <p class="soon"><svg class="mini" aria-hidden="true"><use href="#spark"/></svg> Mais projetos em breve...</p>
+      <div class="page-foot" aria-hidden="true"><span>02</span><i></i><svg class="mini" aria-hidden="true"><use href="#spark"/></svg></div>
     </section>
 
     <!-- Seção Laboratório (Toque Criativo) -->
     <section id="laboratorio" class="section container reveal">
-      <h2 class="section-title">Laboratório Criativo</h2>
-      <p class="section-subtitle">Pequenos experimentos de interface, animações CSS e lógica.</p>
+      <header class="page-head"><h2 class="section-title">Laboratório criativo</h2><p class="section-subtitle">Pequenos experimentos de interface, animações CSS e lógica.</p><svg class="doodle t1" aria-hidden="true"><use href="#spark"/></svg><svg class="doodle t2" aria-hidden="true"><use href="#spark"/></svg></header>
       <div class="lab-list">
         <a href="lab/paletas.html" class="lab-item">
-          <span>01. Gerador de Paletas Minimalistas</span>
-          <span class="arrow">→</span>
+          <span class="lab-art" aria-hidden="true"><span class="sw"><i></i><i></i><i></i><i></i></span></span>
+          <span>Gerador de paletas minimalistas</span>
         </a>
         <a href="lab/relogio.html" class="lab-item">
-          <span>02. Relógio Digital com Glassmorphism</span>
-          <span class="arrow">→</span>
+          <span class="lab-art" aria-hidden="true"><span class="clock">12:00</span></span>
+          <span>Relógio digital com glassmorphism</span>
         </a>
         <a href="lab/filtros.html" class="lab-item">
-          <span>03. Simulador de Filtros de Imagem</span>
-          <span class="arrow">→</span>
+          <span class="lab-art" aria-hidden="true"><span class="filters"><i></i><i></i><i></i></span></span>
+          <span>Simulador de filtros de imagem</span>
         </a>
       </div>
+      <div class="page-foot" aria-hidden="true"><span>03</span><i></i><svg class="mini" aria-hidden="true"><use href="#spark"/></svg></div>
     </section>
 
     <!-- Contato -->
     <section id="contato" class="section container reveal">
-      <div class="contact-box">
-        <h2>Vamos conversar?</h2>
-        <p>Estou aberta a oportunidades, colaborações em projetos e troca de ideias sobre tecnologia.</p>
-        <div class="contact-actions">
-          <button id="copy-email" class="btn btn-primary" data-email="beatrizviana5840@gmail.com">
-            Copiar E-mail
-          </button>
-          <span id="copy-feedback" class="copy-feedback">E-mail copiado! ✨</span>
+      <header class="page-head"><h2 class="section-title">Vamos conversar?</h2><svg class="doodle t1" aria-hidden="true"><use href="#spark"/></svg><svg class="doodle t2" aria-hidden="true"><use href="#spark"/></svg></header>
+      <svg class="doodle plane" aria-hidden="true"><use href="#terminal"/></svg>
+      <div class="contact-grid">
+        <div>
+          <p class="contact-intro">Estou aberta a oportunidades, colaborações em projetos e troca de ideias sobre tecnologia. <svg class="mini" aria-hidden="true"><use href="#heart"/></svg></p>
+          <ul class="contact-list">
+            <li><b aria-hidden="true">@</b><span>beatrizviana5840@gmail.com</span>
+              <button id="copy-email" class="btn btn-outline" data-email="beatrizviana5840@gmail.com">Copiar e-mail</button></li>
+            <li><b aria-hidden="true">in</b><a href="https://www.linkedin.com/in/beatriz-viana-451326268/" target="_blank" rel="noopener">linkedin.com/in/beatriz-viana-451326268</a></li>
+            <li><b aria-hidden="true">gh</b><a href="https://github.com/BeatrizViana123" target="_blank" rel="noopener">github.com/BeatrizViana123</a></li>
+          </ul>
+          <span id="copy-feedback" class="copy-feedback" role="status">E-mail copiado! ✨</span>
         </div>
+        <figure class="qr-card">
+          <svg viewBox="0 0 37 37" role="img" aria-label="QR code do LinkedIn de Beatriz"><rect width="100%" height="100%" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM15 5h1v1h-1zM17 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM14 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM25 12h1v1h-1zM28 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM6 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM32 13h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM6 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM32 15h1v1h-1zM5 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM6 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM30 17h1v1h-1zM31 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM4 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM27 19h1v1h-1zM28 19h1v1h-1zM31 19h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM5 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM21 21h1v1h-1zM24 21h1v1h-1zM27 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM4 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM14 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM16 24h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM30 24h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM20 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM20 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM13 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM18 30h1v1h-1zM21 30h1v1h-1zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM13 31h1v1h-1zM14 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM15 32h1v1h-1zM16 32h1v1h-1zM17 32h1v1h-1zM18 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM26 32h1v1h-1zM29 32h1v1h-1zM31 32h1v1h-1z" fill="#111827"/></svg>
+          <figcaption>Escaneie para me achar no LinkedIn</figcaption>
+        </figure>
       </div>
+      <svg class="doodle leaf" aria-hidden="true"><use href="#leaf"/></svg>
+      <div class="page-foot" aria-hidden="true"><span>04</span><i></i><svg class="mini" aria-hidden="true"><use href="#spark"/></svg></div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container">
-      <p>Desenvolvido com código limpo por Beatriz Viana • 2026</p>
+      <p>Desenvolvido com código limpo por Beatriz Viana <svg class="mini" aria-hidden="true"><use href="#heart"/></svg> 2026</p>
     </div>
   </footer>
 
