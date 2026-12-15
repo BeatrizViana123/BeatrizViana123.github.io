@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Garden App | Beatriz Viana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-garden">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Folha dupla minimalista -->
+  <symbol id="leaf-duo" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 24V11"/>
+      <path d="M14 15c-6 0-10-4-10-10 6 0 10 4 10 10Z"/>
+      <path d="M14 12c6 0 9-3.5 9-8.5-5.5 0-9 3.5-9 8.5Z"/>
+    </g>
+  </symbol>
+  <!-- Gota de rega / umidade -->
+  <symbol id="drop" viewBox="0 0 24 24">
+    <path d="M12 3C12 3 5 10.5 5 15a7 7 0 0 0 14 0c0-4.5-7-12-7-12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  </symbol>
+  <!-- Ramo decorativo lateral -->
+  <symbol id="branch" viewBox="0 0 80 130">
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M14 126C30 92 42 52 56 10"/>
+      <path d="M56 10c10 12 8 26-6 34-6-12-4-24 6-34ZM45 46c-16-2-27-12-28-27 17 1 27 11 28 27ZM39 66c8-14 20-20 34-18-5 16-18 23-34 18ZM30 86C14 87 4 79 2 65c17-2 27 6 28 21ZM24 102c8-12 20-16 32-13-6 13-18 18-32 13Z"/>
+    </g>
+  </symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20S3 14.5 3 8.6C3 4.500 8.500 3 12 7c3.500-4 9-2.500 9 1.600C21 14.500 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+</svg>
+
+  <!-- Navegação -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">&lt;Beatriz Viana /&gt;</a>
+      <nav class="nav-links">
+        <a href="index.html#projetos">← Voltar aos projetos</a>
+        <a href="https://github.com/Guilherme-Ryan31/Smart-Garden" target="_blank" rel="noopener">Repositório GitHub ↗</a>
+        <button id="theme-toggle" aria-label="Alternar tema" title="Alternar modo claro/escuro">
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="section container case-study">
+      <header class="page-head">
+  <p class="hello">Estudo de Caso · App Mobile + IoT</p>
+  <h1 class="section-title">Smart Garden App</h1>
+  <p class="section-subtitle">Monitoramento inteligente de plantas em tempo real conectando sensores ambientais (ESP32) a uma interface mobile intuitiva.</p>
+  <svg class="doodle t1" aria-hidden="true"><use href="#leaf-duo"/></svg>
+  <svg class="doodle t2" aria-hidden="true"><use href="#drop"/></svg>
+  <svg class="doodle garden-branch" aria-hidden="true"><use href="#branch"/></svg>
+</header>
+
+    <!-- Resumo Executivo -->
+      <div class="case-meta">
+        <div>
+          <span>Meu Papel</span>
+          <strong>Documentação de Produto &amp; Back-end</strong>
+        </div>
+        <div>
+          <span>Tecnologias</span>
+          <strong>Flutter, Firebase, ESP32, Figma</strong>
+        </div>
+        <div>
+          <span>Ano</span>
+          <strong>2025</strong>
+        </div>
+      </div>
+
+      <!-- Contexto e Problema -->
+      <div class="case-block">
+        <h2>Por que o projeto foi criado?</h2>
+        <p>Cuidar de plantas em ambientes domésticos ou urbanos exige acompanhamento constante de fatores invisíveis a olho nu, como umidade do solo, temperatura e luminosidade. Muitas pessoas perdem plantas por rega excessiva ou falta de água no momento certo.</p>
+        <p>O <strong>Smart Garden</strong> nasceu com o objetivo de traduzir dados brutos coletados por sensores físicos em orientações simples e alertas em tempo real na palma da mão do usuário.</p>
+      </div>
+
+   <!-- Meu Papel no Projeto -->
+      <div class="case-block highlight-box">
+        <h2>Minha atuação: Documentação &amp; Back-end</h2>
+        <p>Atuei tanto na estruturação documental do produto quanto na construção e integração do back-end, conectando as regras de negócio ao fluxo de dados entre os sensores e o aplicativo:</p>
+        <ul class="case-list">
+          <li><strong>Documentação de produto e requisitos:</strong> Levantamento e especificação de requisitos funcionais e não funcionais, regras de negócio e mapeamento completo dos fluxos de navegação do usuário.</li>
+          <li><strong>Desenvolvimento e estruturação do back-end:</strong> Apoio na arquitetura do banco de dados no Firebase, configuração das coleções de usuários e plantas, autenticação e lógica de armazenamento das leituras dos sensores.</li>
+          <li><strong>Integração hardware-software:</strong> Definição do contrato de dados entre o microcontrolador ESP32, a nuvem e a interface em Flutter para garantir atualizações e alertas em tempo real.</li>
+        </ul>
+      </div>
+
+      <!-- Galeria das 8 Telas -->
+      <div class="case-block">
+        <h2>Jornada do Usuário &amp; Interfaces</h2>
+        <p class="section-subtitle">Fluxo completo das telas projetadas e integradas à aplicação:</p>
+        
+        <div class="screens-grid">
+          <figure class="screen-card">
+            <img src="smart-garden/boas-vindas.jpg" alt="Tela de boas-vindas" />
+            <figcaption><strong>01. Boas-vindas</strong><span>Apresentação inicial e acesso rápido</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="smart-garden/login.png" alt="Tela de login" />
+            <figcaption><strong>02. Login</strong><span>Autenticação segura de conta</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="smart-garden/cadastro.png" alt="Tela de cadastro" />
+            <figcaption><strong>03. Cadastro</strong><span>Criação de perfil para novos usuários</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="smart-garden/visao-geral.png" alt="Visão geral" />
+            <figcaption><strong>04. Visão Geral</strong><span>Painel resumido do jardim</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="smart-garden/minhas-plantas.png" alt="Minhas plantas" />
+            <figcaption><strong>05. Minhas Plantas</strong><span>Catálogo e status individual</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="smart-garden/detalhes.png" alt="Detalhes da planta" />
+            <figcaption><strong>06. Detalhes &amp; Métricas</strong><span>Leitura em tempo real dos sensores</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="smart-garden/scan.png" alt="Conexão e scan" />
+            <figcaption><strong>07. Scan &amp; Conexão</strong><span>Pareamento com o módulo ESP32</span></figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="smart-garden/notificacoes.png" alt="Notificações" />
+            <figcaption><strong>08. Notificações</strong><span>Alertas inteligentes de cuidado</span></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="case-actions">
+        <a href="https://github.com/Guilherme-Ryan31/Smart-Garden" target="_blank" rel="noopener" class="btn btn-primary">Ver código no GitHub ↗</a>
+        <a href="index.html#projetos" class="btn btn-outline">← Voltar para o portfólio</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Desenvolvido com código limpo por Beatriz Viana <svg class="mini" aria-hidden="true"><use href="#heart"/></svg> 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
