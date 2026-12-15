@@ -289,7 +289,15 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .poster { order: -1; width: 92%; }
   .polaroid { max-width: 240px; justify-self: center; }
   .qr-card { width: 210px; justify-self: center; }
-  .plane { width: 120px; height: 60px; left: auto; right: 1rem; top: 2.2rem; }
+  .plane {
+    width: 140px;
+    height: 70px;
+    left: auto;
+    right: 18%;
+    top: auto;
+    bottom: 19.5rem;
+    transform: rotate(25deg);
+  }
   .leaf { display: none; }
   .nav-content { height: auto; flex-wrap: wrap; padding-top: .6rem; padding-bottom: .6rem; row-gap: .4rem; }
   .nav-links { width: 100%; justify-content: space-between; gap: .5rem; }
