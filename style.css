@@ -293,9 +293,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
     width: 140px;
     height: 70px;
     left: auto;
-    right: 18%;
+    right: 32%;
     top: auto;
-    bottom: 19.5rem;
+    bottom: 22.8rem;
     transform: rotate(25deg);
   }
   .leaf { display: none; }
